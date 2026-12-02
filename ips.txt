@@ -12,4 +12,19 @@ www.sage.com:443
 www.roche.com:443
 clickhouse.com:443
 hostinger.com:443
-https://caodaye.github.io/gate/nodes.txt
+s.bookcdn.com:443#US 电信优选[s.bookcdn.com 185ms]
+store.ubisoft.com:443#US 电信优选[store.ubisoft.com 185ms]
+www.epicgames.com:443#US 电信优选[www.epicgames.com 186ms]
+dynadot.com:443#US 电信优选[dynadot.com 186ms]
+www.trump.com:443#US 电信优选[www.trump.com 187ms]
+envato.com:443#US 电信优选[envato.com 188ms]
+172.64.159.40:443#SG 电信优选[85ms]
+172.64.229.39:443#JP 电信优选[91ms]
+172.64.229.208:443#JP 电信优选[97ms]
+162.159.236.78:443#US 电信优选[194ms]
+104.19.42.151:443#US 电信优选[198ms]
+104.19.42.128:443#US 电信优选[198ms]
+172.64.83.213:443#US 电信优选[198ms]
+162.159.236.189:443#US 电信优选[198ms]
+104.19.42.231:443#US 电信优选[199ms]
+104.19.2.25:443#US 电信优选[200ms]
